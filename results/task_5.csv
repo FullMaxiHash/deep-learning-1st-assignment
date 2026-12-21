@@ -1,0 +1,51 @@
+﻿model,rule,operating_point,threshold,soc_reference,training_seconds,inference_seconds_per_10000,pr_auc,roc_auc,accuracy,f1,precision,recall,fpr,tn,fp,fn,tp,false_alarms_per_million,record_type,attack_label,detected,total,support_note,row_id,source_day,raw_label,target,predicted,score,error
+logistic_regression,maximum_f1,primary,0.7270874977111816,1000000 benign flows,50.83692419999716,0.0026445737468822,0.9698071664818668,0.9928985902014372,0.9734478660052638,0.9121761891867496,0.9223795229595976,0.9021961235542684,0.0136973553760419,275570.0,3827.0,4930.0,45477.0,13697.355376041976,test_metric,,,,,,,,,,,
+tree_model,maximum_f1,primary,0.8439058074826356,1000000 benign flows,24.149041299999222,0.0330019223539816,0.999092953839722,0.999968672952254,0.9991237219681992,0.9971304028358372,0.9981512404580152,0.9961116511595612,0.0003328596942701,279304.0,93.0,196.0,50211.0,332.8596942701604,test_metric,,,,,,,,,,,
+mlp,maximum_f1,primary,0.6893683671951294,1000000 benign flows,252.4669681000014,0.0063785854627301,0.9980552181848132,0.9995573877291482,0.9942329383512633,0.9811163400250194,0.9820133161085164,0.9802210010514412,0.0032391185302633,278492.0,905.0,997.0,49410.0,3239.1185302633885,test_metric,,,,,,,,,,,
+logistic_regression,maximum_f1,primary,0.7270874977111816,1000000 benign flows,,,0.971044579078746,0.9931276841213624,0.9740274703617234,0.913964886906914,0.9257548628631888,0.9024714376388449,0.0130604093144448,275745.0,3649.0,4917.0,45499.0,13060.409314444834,validation_threshold,,,,,,,,,,,
+tree_model,maximum_f1,primary,0.8439058074826356,1000000 benign flows,,,0.9988960238985288,0.9999548915765912,0.999154058397259,0.997230521833216,0.9981321410829608,0.9963305299904792,0.0003364424432879,279300.0,94.0,185.0,50231.0,336.4424432879733,validation_threshold,,,,,,,,,,,
+mlp,maximum_f1,primary,0.6893683671951294,1000000 benign flows,,,0.9984146602246842,0.9996639716224404,0.9947970043358296,0.9829765282434872,0.9832691620688286,0.9826840685496668,0.0030172444648059,278551.0,843.0,873.0,49543.0,3017.2444648059727,validation_threshold,,,,,,,,,,,
+,,,,,,,,,,,,0.5518867924528302,,,,,,,attack_recall,Bot,117.0,212.0,,,,,,,,
+,,,,,,,,,,,,0.9995808445981348,,,,,,,attack_recall,DDoS,19078.0,19086.0,,,,,,,,
+,,,,,,,,,,,,0.9993506493506492,,,,,,,attack_recall,DoS GoldenEye,1539.0,1540.0,,,,,,,,
+,,,,,,,,,,,,0.9980010763435072,,,,,,,attack_recall,DoS Hulk,25962.0,26014.0,,,,,,,,
+,,,,,,,,,,,,0.9961734693877552,,,,,,,attack_recall,DoS Slowhttptest,781.0,784.0,,,,,,,,
+,,,,,,,,,,,,0.9948652118100128,,,,,,,attack_recall,DoS slowloris,775.0,779.0,,,,,,,,
+,,,,,,,,,,,,0.9976798143851509,,,,,,,attack_recall,FTP-Patator,860.0,862.0,,,,,,,,
+,,,,,,,,,,,,,,,,,,,attack_recall,Heartbleed,3.0,3.0,sparse test support,,,,,,,
+,,,,,,,,,,,,,,,,,,,attack_recall,Infiltration,4.0,5.0,sparse test support,,,,,,,
+,,,,,,,,,,,,0.9850746268656716,,,,,,,attack_recall,PortScan,264.0,268.0,,,,,,,,
+,,,,,,,,,,,,0.9942084942084942,,,,,,,attack_recall,SSH-Patator,515.0,518.0,,,,,,,,
+,,,,,,,,,,,,0.9426229508196722,,,,,,,attack_recall,Web Attack - Brute Force,230.0,244.0,,,,,,,,
+,,,,,,,,,,,,,,,,,,,attack_recall,Web Attack - SQL Injection,0.0,1.0,sparse test support,,,,,,,
+,,,,,,,,,,,,0.912087912087912,,,,,,,attack_recall,Web Attack - XSS,83.0,91.0,,,,,,,,
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,1735640.0,Thursday,BENIGN,0.0,1.0,1.0,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2710506.0,Friday,BENIGN,0.0,1.0,1.0,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,1037739.0,Wednesday,BENIGN,0.0,1.0,1.0,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,994387.0,Wednesday,BENIGN,0.0,1.0,1.0,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,1684408.0,Thursday,BENIGN,0.0,1.0,0.999999999999998,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2230875.0,Friday,BENIGN,0.0,1.0,0.999940858848808,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2231055.0,Friday,BENIGN,0.0,1.0,0.999940858848808,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2807057.0,Friday,BENIGN,0.0,1.0,0.9993993421146382,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2434846.0,Friday,BENIGN,0.0,1.0,0.9981818094583118,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,1883177.0,Thursday,BENIGN,0.0,1.0,0.9962417691992148,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,1756829.0,Thursday,BENIGN,0.0,1.0,0.9957282148449468,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,477247.0,Monday,BENIGN,0.0,1.0,0.9914706830779656,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,2126333.0,Thursday,BENIGN,0.0,1.0,0.9913596858225756,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,333242.0,Monday,BENIGN,0.0,1.0,0.9874477150617744,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,BENIGN,,,,877173.0,Tuesday,BENIGN,0.0,1.0,0.9832258439378404,FP
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Web Attack - XSS,,,,2029307.0,Thursday,Web Attack � XSS,1.0,0.0,0.0006542177458551,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,DoS Hulk,,,,1090027.0,Wednesday,DoS Hulk,1.0,0.0,0.0014183662888189,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Web Attack - XSS,,,,2043195.0,Thursday,Web Attack � XSS,1.0,0.0,0.0014943328246602,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Bot,,,,2733760.0,Friday,Bot,1.0,0.0,0.0030349159840733,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,PortScan,,,,2595407.0,Friday,PortScan,1.0,0.0,0.006577315150725,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,PortScan,,,,2605489.0,Friday,PortScan,1.0,0.0,0.0089572886026646,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,PortScan,,,,2629365.0,Friday,PortScan,1.0,0.0,0.0101341787686955,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Bot,,,,2728104.0,Friday,Bot,1.0,0.0,0.0136062690997893,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,DDoS,,,,2276471.0,Friday,DDoS,1.0,0.0,0.0384196145013556,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Web Attack - XSS,,,,2040110.0,Thursday,Web Attack � XSS,1.0,0.0,0.0962893167503619,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Bot,,,,2753867.0,Friday,Bot,1.0,0.0,0.1172430668053449,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Web Attack - SQL Injection,,,,2050374.0,Thursday,Web Attack � Sql Injection,1.0,0.0,0.1566130463343308,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,DoS slowloris,,,,1045097.0,Wednesday,DoS slowloris,1.0,0.0,0.2180447243530606,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,DDoS,,,,2183103.0,Friday,DDoS,1.0,0.0,0.2276047492891613,FN
+,,,,,,,,,,,,,,,,,,,misclassified_flow,Web Attack - XSS,,,,2036202.0,Thursday,Web Attack � XSS,1.0,0.0,0.2470531761410675,FN
