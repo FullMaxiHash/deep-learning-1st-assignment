@@ -1,0 +1,9 @@
+﻿model,stage,hyperparameters,validation_pr_auc,training_seconds,training_rows,inference_seconds_per_10000
+logistic_regression,tuning,"{""C"": 0.1}",0.9591215681322858,2.034285900001123,200000,
+logistic_regression,tuning,"{""C"": 1.0}",0.965102711698994,3.192609799996717,200000,
+logistic_regression,tuning,"{""C"": 10.0}",0.9683358588014936,3.550492700000177,200000,
+tree_model,tuning,"{""max_leaf_nodes"": 15, ""max_iter"": 100}",0.9997595388907068,2.833847000001697,200000,
+tree_model,tuning,"{""max_leaf_nodes"": 31, ""max_iter"": 100}",0.9998580850202446,3.3336834000001545,200000,
+tree_model,tuning,"{""max_leaf_nodes"": 31, ""max_iter"": 150}",0.9998807823583956,4.580946800000675,200000,
+logistic_regression,final_refit,"{""C"": 10.0}",0.971044579078746,50.83692419999716,1539423,0.0016157423971865
+tree_model,final_refit,"{""max_iter"": 150, ""max_leaf_nodes"": 31}",0.9988960238985288,24.149041299999222,1539423,0.0204644431640929
