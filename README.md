@@ -2,7 +2,7 @@
 
 <img src="assets/header_animation.gif" alt="Animated CIC-IDS2017 intrusion detection banner" width="100%">
 
-# Leakage-Aware Evaluation of Machine-Learning Models for CIC-IDS2017 Intrusion Detection
+# Assignment 1:Leakage-Aware Evaluation of Machine-Learning Models for CIC-IDS2017 Intrusion Detection
 
 **Deep Learning in Cybersecurity · Astana IT University**
 
